@@ -1,19 +1,3 @@
-<h1 align="center">Analista Funcional Júnior | Analista de Requisitos | Analista de Negócios</h1>
-
-<p align="center">
-  Atuação na análise de sistemas ERP, levantamento de regras de negócio, mapeamento de processos (BPMN), documentação funcional, escrita de histórias de usuário (User Stories), critérios de aceite e homologação (UAT).
-</p>
-
-## Competências Funcionais & Processos
-<p>
-  <img src="https://img.shields.io/badge/Análise_de_Requisitos-1E3A8A?style=for-the-badge" alt="Análise de Requisitos"/>
-  <img src="https://img.shields.io/badge/Regras_de_Negócio-1E3A8A?style=for-the-badge" alt="Regras de Negócio"/>
-  <img src="https://img.shields.io/badge/Mapeamento_BPMN-0F766E?style=for-the-badge" alt="Mapeamento BPMN"/>
-  <img src="https://img.shields.io/badge/Histórias_de_Usuário-0F766E?style=for-the-badge" alt="Histórias de Usuário"/>
-  <img src="https://img.shields.io/badge/Critérios_de_Aceite-0F766E?style=for-the-badge" alt="Critérios de Aceite"/>
-  <img src="https://img.shields.io/badge/Homologação_(UAT)-334155?style=for-the-badge" alt="Homologação UAT"/>
-  <img src="https://img.shields.io/badge/Documentação_Funcional-334155?style=for-the-badge" alt="Documentação Funcional"/>
-</p>
 
 ## Plataformas de Tickets & Gestão
 <p>
